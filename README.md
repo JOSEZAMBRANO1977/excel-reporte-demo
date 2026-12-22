@@ -10,6 +10,14 @@ Demo en Python (pandas + openpyxl) para limpiar datos de ventas y exportar un ar
 * `producto`
 * `cantidad`
 * `precio`
+## Vista previa del reporte generado
+
+### Hoja `Resumen`
+![Resumen del reporte](docs/docsresumen.png)
+
+### Hoja `Descartados`
+![Registros descartados con motivo](docs/doscdescartados.png)
+
 
 ## Instalacion y ejecucion rapida
 ```bash
